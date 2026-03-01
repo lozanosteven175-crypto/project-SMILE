@@ -1,0 +1,378 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --primary-color: #2f5d62;
+    --secondary-color: #5e8b7e;
+    --background-color: #1b3a3f;
+    --accent-color: #cfdedc;
+    --text-color: #f4f8f7;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    font-family: 'Noto Sans', sans-serif;
+ 
+
+/* Hero Section */
+
+.logo-outline {
+    border: 3px solid white;
+}
+
+.hero-heading {
+    color: #fff;
+    text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.85);
+}
+
+.hero-section {
+    background-image: 
+        linear-gradient(
+            to bottom,
+            rgba(27, 58, 63, 0.1) 60%,
+            rgba(27, 58, 63, 0.6) 87%,
+            rgba(27, 58, 63, 1) 100%
+        ),    
+        url(picture_1.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 95vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Button */
+.btn-explore {
+    margin-top: 20px;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    border: none;
+    transition: background-color 0.3s;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.btn-explore:hover {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar {
+    background-color: #f4f8f7;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 2rem;
+    color: #f4f8f7;
+
+}
+.navbar-brand img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    color:var(--text-color ) !important;
+}
+
+.nav-link {
+    color: var(--background-color) !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--accent-color) !important;
+}
+
+/* Responsive Logo Visibility */
+@media (max-width: 991.98px) {
+    .brand-name {
+        display: none !important;
+    }
+}
+
+/* Section Styles */
+#mental-health-info {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+#mental-health-info h2 {
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+.accordion-button {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    font-weight: bold;
+    border: none;
+
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--accent-color);
+    color: var(--background-color);
+}
+
+.accordion-button:not(.collapsed)::after {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23F1FAEE'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.accordion-body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    padding: 15px;
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    color: var(--background-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-color);
+    color: var(--background-color);
+}
+
+/* Stress Management Section */
+#stress-management {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    padding: 40px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#stress-management h2 {
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+#stress-management p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.stress-tips-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.stress-tip {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    background-color: var(--background-color); 
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.stress-tip::first-letter {
+  font-weight: 700;
+  font-size: 100;
+  margin-right: 2px;
+}
+
+.letter-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background-color: #6c63ff;
+  color: white;
+  border-radius: 50%;
+  font-weight: 700;   /* ← makes it bold */
+}
+.tip-icon {
+    width: 30px;
+    height: 30px;
+}
+
+#stress-management .btn-primary {
+    margin-top: 20px;
+    background-color: var(--secondary-color);
+    color: var(--background-color);
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+#stress-management .btn-primary:hover {
+    background-color: var(--accent-color);
+}
+
+/* Resources Section */
+#resources {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    padding: 40px 0;
+}
+
+#resources h2 {
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+#resources h5 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* General Card Styling */
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.card-body {
+    margin-bottom: 1em;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.card-title a:hover {
+    text-decoration: underline;
+}
+
+/* Emergency Card Styling */
+.emergency-card {
+    background-color: #d62828;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.emergency-card h4 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.emergency-card ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.emergency-card li {
+    margin-bottom: 0.5rem;
+}
+
+.emergency-card a {
+    color: var(--background-color);
+    text-decoration: underline;
+}
+
+.emergency-card a:hover {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--secondary-color) !important;
+    color: var(--background-color) !important;
+    font-size: 0.9rem;
+}
+
+.footer h5 {
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.footer a {
+    color: var(--background-color);
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+/* Social Media Icons */
+.social-icons a {
+    font-size: 1.5rem;
+    transition: color 0.3s ease-in-out;
+}
+
+.social-icons a:hover {
+    color: var(--accent-color);
+}
+
+/* Newsletter Signup */
+.input-group input {
+    border: none;
+    border-radius: 0;
+    padding: 0.5rem 1rem;
+    outline: none;
+}
+
+.input-group button {
+    border-radius: 0;
+    background-color: var(--text-color);
+    border: none;
+    color: var(--background-color);
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.input-group button:hover {
+    background-color: var(--accent-color);
+}
+
+/* Footer Bottom Text */
+.footer-bottom {
+    border-top: 1px solid var(--primary-color);
+    padding-top: 1rem;
+    font-size: 1rem;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+.footer-bottom a {
+    font-size: 1rem;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .footer {
+        text-align: center;
+    }
+
+    .footer .row>div {
+        margin-bottom: 2rem;
+    }
+}
